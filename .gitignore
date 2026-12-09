@@ -1,0 +1,29 @@
+# Entorno virtual de Python
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema operativo y editores
+.DS_Store
+.vscode/
+.idea/
+
+# Herramientas locales
+.playwright-mcp/
+.streamlit/secrets.toml
+
+# --- Datos ---
+# Los datos crudos son pesados y se descargan con obtener_datos.py
+*.zip
+*.parcial
+data/gtfs/
+data/validaciones/
+data/*.geojson
+data/*.csv
+
+# Los datos procesados SÍ se suben (el tablero los necesita), excepto este,
+# que pesa unos 47 MB, no lo usa app.py y se regenera con procesar_datos.py
+data/procesados/oferta_paradero_hora.csv
